@@ -2,20 +2,20 @@ const KRALEI = {
   nom: "Kralei",
   image: "images/Kralei Female Base Copy-Portrait.png",
   accroche:
-    "Anciens maîtres de la magie, les nains ne jurent plus que par la force de leur bras.",
+    "Maitres de la jungle, les kraleir utilisent la force de leurs quatre bras pour aider les plus faibles.",
   resume:
-    "Maîtres de la forge, les nains sont solides comme la pierre et ont une volonté d'acier .",
+    "Incarnations de la force et de la bravoure, les kraleir survivent dans les jungles grâce à leurs quatre puissants bras.",
   description: [
-    "<i>Jamais vous ne croiserez d’êtres plus têtus que les seigneurs nains. Solides comme l’acier, les nains ont une volonté de fer et un sens aigu du devoir. Parfois méfiants envers les étrangers, les nains forgent des liens et des relations solides avec leur famille et leurs amis.</i>",
+    "<i> La jungle est le refuge de nombreuses créatures. Les kraleir sont les plus dangeureuses de ces créatures. Unis par la force de leur communauté, les kraleir ressentent le devoir d’aider les plus faibles à prospérer et croient que leur communauté est aussi forte que le plus faible des kraleir.</i>",
     {
       titre: "Description physique",
       texte:
-        "Les nains sont petits et trapus : ils mesurent trente centimètres de moins que la plupart des elvéns, avec un corps large et une carrure massive. Quel que soit leur genre, ils sont fiers de la longueur de leurs cheveux et de leur barbe qu’ils tressent en motifs complexes dont certains désignent un clan précis. Une longue barbe est signe de maturité et d’honneur dans de nombreux clans. Un nain atteint l’âge adulte vers 25 ans.",
+        "Les kraleir sont grands et musclés: ils mesurent souvent près des deux mètres et possèdent une musculature très développée. Souvent imberbes, les kraleir ont tous une chevelure foncée qui les aide, avec leur peau verte, à se camoufler dans les jungles. Les kraleir vivent 90 ans et atteignent l’âge adulte à 17 ans.",
     },
     {
       titre: "Société",
       texte:
-        "Autrefois, les nains vivaient sous la tyrannie des seigneurs elfiques. Obligés de se cacher dans les montagnes pour fuir les elfes, seigneurs des cieux, les nains devinrent les maîtres des arcanes et des runes. Pendant l’épidémie de l’Arcane, ils abandonnèrent la magie pour se concentrer sur l’artisanat. Maintenant, ils vivent dans des citadelles-montagnes disséminées à la surface, ce qui creuse de grands fossés culturels entre les clans. Presque tous partagent pourtant la passion de la pierre, du métal et de la famille. Rares sont ceux que l’on voit sans leur dague de clan à la ceinture, forgée juste avant leur naissance et propre à leur lignée.",
+        "Les kraleir s’organisent en grandes tribus dans les jungles du monde connu. Pour eux, la tribu est une véritable famille qu’il faut aider et protéger. Depuis toujours, ils sont en conflit avec les ciminiens, un peuple vivant au sommet des arbres des jungles. Ils s’intéressent très peu à la magie et ils préfèrent la compagnie des nombreux esprits qui peuplent Müsinant. Certains deviennent même des chamans, des guides spirituels guidant les tribus. Les kraleir vivent pour la gloire du combat et de la chasse. Lorsqu’ils atteignent l’âge adulte, ils sont envoyés dans la jungle pour vaincre une puissante créature et ramener sa dépouille. Les kraleir marquent leurs réussites à l'aide de tatouages qui parcourent leur corps.",
     },
     {
       titre: "Croyances",
