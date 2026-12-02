@@ -26,25 +26,25 @@ const KRALEI = {
       ],
     },
   ],
-  tags: ["Nain", "Humanoïde"],
-  pv: "10",
+  tags: ["Kralei", "Humanoïde"],
+  pv: "8",
   taille: "Moyenne",
-  vitesse: "20 pieds",
-  bonus: "Constitution, Sagesse, Libre",
-  defauts: "Charisme",
-  vision: "Vision dans le noir",
-  langues: "Commun, Nain",
-  infos: [["Espérance de vie", "Environ 350 ans"]],
+  vitesse: "25 pieds",
+  bonus: "Force, Constitution, Libre",
+  defauts: "Intelligence",
+  vision: "Vision dans la pénombre",
+  langues: "Commun, Kralei",
+  infos: [["Espérance de vie", "Environ 100 ans"]],
   capacites: [
     {
-      titre: "<i>Darkvision</i>",
+      titre: "<i>Low-light vision</i>",
       texte:
-        "You can see in darkness and dim light just as well as you can see in bright light, though your vision in darkness is in black and white.",
+        "You can see in dim light as though it were bright light, so you ignore the concealed condition due to dim light.",
     },
     {
-      titre: "<i>Dague de clan</i>",
+      titre: "<i>Four Armed</i>",
       texte:
-        "Vous recevez une dague de clan, offerte à votre naissance. La vendre est un crime terrible qui attire le mépris des autres nains.",
+        "You have four arms, which allows you to wield and hold up to four hands' worth of weapons and equipment. At any time, one pair of hands is designated as your active hands. You can change this designation from one pair of hands to another by taking the Switch Hands action, which is a single action. You can wield items only with your active hands.",
     },
   ],
 };
